@@ -130,9 +130,8 @@ jupyter notebook notebooks/
 - Build a model that excludes clinical assessment scores to test whether earlier, cheaper prediction is possible.
 - Extend agreement/stability analyses to all test patients and to other explainers; assess calibration and fairness across age, gender and ethnicity.
 
-## Team
+## Author
 
-- **Md Mahadi Hasan Tanjid Talukdar**: data pipeline and model development
 - **Md Mezba Alam**: explainability and evaluation (SHAP/LIME pipelines, agreement, stability, deletion fidelity, signal audit)
 
 **Supervisor:** Arpita Ghose Tusi, Lecturer, Dept. of CSE, Daffodil International University
