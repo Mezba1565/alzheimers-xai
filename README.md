@@ -8,7 +8,7 @@ This project builds an explainable machine learning framework that predicts an A
 
 | Path | What it is |
 | --- | --- |
-| [`notebooks/`](notebooks/) | Google Colab notebook with the full pipeline (data, models, SHAP/LIME, explanation-quality analyses) |
+| `notebooks/` | Google Colab notebook with the full pipeline (data, models, SHAP/LIME, explanation-quality analyses), to be added |
 | [`docs/FYDP_Final_Report_Alzheimers_XAI.pdf`](docs/FYDP_Final_Report_Alzheimers_XAI.pdf) | Final project report |
 | [`docs/Final_Defense_Alzheimers_XAI.pptx`](docs/Final_Defense_Alzheimers_XAI.pptx) | Final defense presentation slides |
 | [`index.html`](index.html) | **Alzheimer's Risk Explorer**: an interactive, self-contained demo page showing a risk estimate with a SHAP-style explanation as patient values are entered |
@@ -111,7 +111,7 @@ AD is the most common cause of dementia, and diagnosis usually depends on neuroi
 
 **Google Colab (recommended)**
 
-1. Open the notebook in [`notebooks/`](notebooks/) in Google Colab (CPU runtime is enough, no GPU needed).
+1. Open the notebook from `notebooks/` in Google Colab (CPU runtime is enough, no GPU needed).
 2. Download `alzheimers_disease_data.csv` from the [Kaggle dataset page](https://www.kaggle.com/datasets/rabieelkharoua/alzheimers-disease-dataset) and upload it to the Colab session (or mount Google Drive).
 3. Run all cells. The full notebook takes about 20–25 minutes and exports every table as CSV and every figure as a 300 dpi PNG. All random steps use seed 42, so results are reproducible.
 
