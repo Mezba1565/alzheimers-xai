@@ -8,7 +8,7 @@ This project builds an explainable machine learning framework that predicts an A
 
 | Path | What it is |
 | --- | --- |
-| `notebooks/` | Google Colab notebook with the full pipeline (data, models, SHAP/LIME, explanation-quality analyses), to be added |
+| [`notebooks/Alzheimers_XAI_Full_Pipeline_f2.ipynb`](notebooks/Alzheimers_XAI_Full_Pipeline_f2.ipynb) | Google Colab notebook with the full pipeline (data, models, SHAP/LIME, explanation-quality analyses) |
 | [`docs/FYDP_Final_Report_Alzheimers_XAI.pdf`](docs/FYDP_Final_Report_Alzheimers_XAI.pdf) | Final project report |
 | [`docs/Final_Defense_Alzheimers_XAI.pptx`](docs/Final_Defense_Alzheimers_XAI.pptx) | Final defense presentation slides |
 | [`index.html`](index.html) | **Alzheimer's Risk Explorer**: an interactive, self-contained demo page showing a risk estimate with a SHAP-style explanation as patient values are entered |
